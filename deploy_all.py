@@ -8,7 +8,11 @@ D = pathlib.Path.home() / "workspace/site-deploy"
 # single-argument limit, so upload_file fails with "Argument list too long"
 # and create_deployment then fails with missing_files (learned 2026-10-20).
 FILES = ["index.html", "siesta-key.html", "bradenton.html", "venice.html",
-         "north-port.html", "osprey.html", "nokomis.html",
+         "north-port.html", "osprey.html", "nokomis.html", "sarasota-brake-repair.html",
+         "sarasota-battery-replacement.html", "sarasota-alternator-replacement.html",
+         "sarasota-starter-replacement.html", "sarasota-diagnostics.html",
+         "sarasota-oil-change.html", "sarasota-serpentine-belt-replacement.html",
+         "sarasota-pre-purchase-inspection.html",
          "sitemap.xml", "robots.txt", "style.css",
          "googleb69e50a57484eb93.html"]
 

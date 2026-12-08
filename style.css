@@ -194,3 +194,14 @@
 .form-note { grid-column:1 / -1; margin:0; color:var(--ink-soft); font-size:15px; }
 .form-note a { color:inherit; }
 @media (max-width:640px){ .appt-form { grid-template-columns:1fr; } .appt-form .btn { width:100%; } }
+
+.reviews { background:var(--surface); }
+.review-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.review-card { background:var(--paper); border:1px solid var(--line); border-radius:var(--radius-md); padding:clamp(24px,3vw,36px); }
+.review-card h3 { font-size:clamp(24px,2.6vw,30px); }
+.review-card p { color:var(--ink-soft); margin:14px 0 0; }
+.review-tag { margin:0 0 12px; font-size:14px; font-weight:700; letter-spacing:.02em; text-transform:uppercase; color:var(--accent); }
+.review-cta { background:var(--deep); color:var(--on-deep); border-color:var(--deep); }
+.review-cta p { color:#c8d1d5; }
+.review-cta .btn { margin-top:22px; }
+@media (max-width:640px){ .review-grid { grid-template-columns:1fr; } }
